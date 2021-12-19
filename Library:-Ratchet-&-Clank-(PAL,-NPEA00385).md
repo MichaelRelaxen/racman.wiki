@@ -54,6 +54,8 @@ moby = Moby:findAll(0xb) -- Get an array of all the vendors in current level
 moby = Moby(0xac1010) -- Instantiate a moby with the absolute address of 0xac1010
 ```
 
+To find Moby IDs present in a particular level, use [Replanetizer](https://github.com/RatchetModding/Replanetizer) to load the level files and look through `Models viewer`.
+
 ### Properties
 `x`: `float` – Moby X-position  
 `y`: `float` – Moby Y-position  
