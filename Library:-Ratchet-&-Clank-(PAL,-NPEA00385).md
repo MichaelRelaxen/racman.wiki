@@ -18,7 +18,7 @@ Globally available object to manipulate the player object. With this you can set
 `x`: `float` – Player's X-position  
 `y`: `float` – Player's Y-position  
 `z`: `float` – Player's Z-position  
-`rotation_z`: `float` – Player's Z-rotation 
+`rotation_z`: `float` – Player's Z-rotation  
 `bolts`: `int` – Bolt count  
 `health`: `int` – Current player health  
 `state`: `int` – Player state, if they're locked in place, in bonking-animation, etc.  
