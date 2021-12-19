@@ -40,3 +40,6 @@ end
 
 ### `OnUnload`
 `OnUnload` is ran as the mod is being unloaded, this is so you can undo any changes made to the game. RaCMAN makes an effort to run this function even if your automation makes an unrecoverable error, but that might not always be the case, depending on the error.
+
+## Development
+You can use the built-in `print()`-function to print messages to the console. You can open the console from RaCMAN by hitting the "Console"-button in the RaCMAN mod loader window. 
