@@ -1,1 +1,1 @@
-Welcome to the racman wiki!
+For mod development help, look at the items in the sidebar. Items without a link have not been created yet. 
