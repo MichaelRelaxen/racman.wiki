@@ -78,4 +78,4 @@ Moby:findFirst(moby_id)
 ```lua
 Moby:findAll(moby_id)
 ```
-> Returns the all mobys matching the supplied ID in an array. This is a static function, you use it on the class, not an instantiated object. See above for examples. 
+> Returns the all mobys matching the supplied ID in an array. This is a static function, you use it on the class, not an instantiated object. See above for examples. If you set `moby_id` as -1, this will return all mobys.
