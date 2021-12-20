@@ -28,10 +28,9 @@ Globally available object to manipulate general game stuff.
 
 ### Properties
 `planet`: `int` – ID of current planet/level you're on.  
-`state`: `int` – Current game state, like if currently playing (0) or in a cut scene (2) or in the pause menu (3).
-`fov`: `float` – Camera Field-of-View
-`_time`: `int` – Global timer used for some shit. Don't set this, you'll have a bad time. 
-
+`state`: `int` – Current game state, like if currently playing (0) or in a cut scene (2) or in the pause menu (3).  
+`fov`: `float` – Camera Field-of-View  
+`_time`: `int` – Global timer used for some shit. Don't set this, you'll have a bad time.  
 
 ### Functions
 ```lua
