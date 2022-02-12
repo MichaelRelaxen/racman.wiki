@@ -10,3 +10,5 @@
 # Game patches and mods
 * Quickstart: Simple game patches
 * Quickstart: Compiling a mod
+
+# [Custom input display skins](Custom-input-display-skins)
