@@ -8,7 +8,7 @@
 * Making a game library
 
 # Game patches and mods
-* [Game patches](Game patches)
+* [Game patches](Game-patches)
 * Quickstart: Simple game patches
 * Quickstart: Compiling a mod
 
