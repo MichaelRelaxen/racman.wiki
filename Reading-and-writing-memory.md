@@ -32,9 +32,9 @@ The `subscribe_memory` function allows you to register a callback function to be
 
 The function takes in three arguments:
 
-`address`: the memory address to monitor
-`size`: the number of bytes to monitor
-`callback`: a Lua function that will be called whenever the memory changes. The function will be passed a single argument, which is a byte array containing the new value of the memory.
+`address`: the memory address to monitor  
+`size`: the number of bytes to monitor  
+`callback`: a Lua function that will be called whenever the memory changes. The function will be passed a single argument, which is a byte array containing the new value of the memory.  
   
 The function uses the SubMemory method of the Ratchetron class, passing it the process ID of the currently running game, the memory address to monitor, the number of bytes to monitor and the callback function. The callback function is passed the new value of the memory as a byte array, which is passed to the Lua function as a parameter.
 
