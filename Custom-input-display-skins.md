@@ -2,9 +2,24 @@
 Input display skins are all in the `controllerskins` folder. Skin names (as you see them in the skin selection drop down) are the names of the folders directly in the `controllerskins` folder.
 
 ### Making my own skin
-Make a copy of any of the skin folders already in the `controllerskins` folder to get started. Replace the skin image in that folder with yours. If you want a different layout than the skin you
-copied, you need to edit the `skin.txt` file in the folder. This is to adjust the sprite cutouts to fit your layout. Example `skin.txt` looks like this: 
+To create a custom skin, you can start by copying one of the existing skin folders in the "controllerskins" folder. Then, you can replace the image in that folder with your own image. If you want to change the layout of the buttons, you can edit the "skin.txt" file in the folder. This file contains information about where the different button sprites are located in the image and their position on the screen.
+
+The "skin.txt" file is divided into several sections, each representing a different button or part of the controller. Each section starts with the name of the button or part, followed by information about the location of the sprite in the image and the position on the screen.
+
+For example:
+```yaml
+# Base controller image
+base: 0, 0, 0, 0, 800, 558
 ```
+
+This is the section for the base controller image, it specifies that the base controller should be drawn at position (0,0) on the screen, and the sprite is located at (0,0) in the image, with a width of 800 pixels and a height of 558 pixels.
+
+It's important to note that the image that the skin.txt file refers to should be in the same folder as the .png and the image should be in png format.
+
+It's also important to mention that the positions of the sprites are specified in the skin.txt file are relative to the top left corner of the image, and the positions on the screen are specified in pixels.
+
+Example `skin.txt` looks like this: 
+```yaml
 # Add in numbers following the structure below.
 # Name: drawX, drawY, spriteX, spriteY, spriteWidth, spriteHeight
 
