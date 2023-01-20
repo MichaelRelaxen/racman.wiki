@@ -26,3 +26,21 @@ C# byte arrays aren't super useful to work with in Lua so there are a couple of 
 
 ## Endianness
 The PS3 uses big-endian and that's what's returned with the Ratchetron APIs, but if you use the convenience conversion functions you shouldn't need to think about it.  
+
+## Subscribing to memory
+The `subscribe_memory` function allows you to register a callback function to be called whenever the value of a specified memory address changes.
+
+The function takes in three arguments:
+
+`address`: the memory address to monitor
+`size`: the number of bytes to monitor
+`callback`: a Lua function that will be called whenever the memory changes. The function will be passed a single argument, which is a byte array containing the new value of the memory.
+  
+The function uses the SubMemory method of the Ratchetron class, passing it the process ID of the currently running game, the memory address to monitor, the number of bytes to monitor and the callback function. The callback function is passed the new value of the memory as a byte array, which is passed to the Lua function as a parameter.
+
+To use this function in your Lua code, you can call it like this:
+
+```lua
+subscribe_memory(address, size, callback)
+```
+where address is the memory address to monitor, size is the number of bytes to monitor, and callback is the Lua function that should be called when the memory changes.
