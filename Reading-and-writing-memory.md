@@ -41,6 +41,9 @@ The function uses the SubMemory method of the Ratchetron class, passing it the p
 To use this function in your Lua code, you can call it like this:
 
 ```lua
-subscribe_memory(address, size, callback)
+local sub_id = subscribe_memory(address, size, callback)
 ```
 where address is the memory address to monitor, size is the number of bytes to monitor, and callback is the Lua function that should be called when the memory changes.
+
+**Note: Remember to unsubscribe when you're done with it or in `OnUnload()` using `Ratchetron:ReleaseSubID(sub_id)`.**  
+If you don't release the memory subscription, the user's PS3 is going to keep that in memory until their PS3 is restarted, leading to a memory leak. 
